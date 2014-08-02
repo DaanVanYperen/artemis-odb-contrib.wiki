@@ -1,5 +1,7 @@
 ## Customizing the eventbus
 
+If you want to change the eventbus behavior there are some options.
+
 ### Overriding event dispatching
 
 If you need better performance, asynchronous events or otherwise, you can implement your own version of 
