@@ -1,6 +1,6 @@
 - **Systems**
 - **Event Bus**
   - [[The Basics|EventBasics]]
-  - [[Subscribing|CreatingListener]]
+  - [[Subscribing|EventListener]]
   - [[Dispatching|DispatchEvent]]
   - [[Custom Event Handling|EventStrategy]]
