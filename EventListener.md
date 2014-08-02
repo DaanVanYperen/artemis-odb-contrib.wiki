@@ -17,7 +17,7 @@ public void myCustomListener( MyEvent event )
 
 Provided the `EventManager` is part of your `World`, all listeners on systems and managers are be automatically registered upon world initialization. 
 
-Systems or managers added after the fact must be manually registered.
+Systems or managers added after the fact must be manually registered. see 'Listeners on other objects' below.
 
 ## Listeners on other objects
 
