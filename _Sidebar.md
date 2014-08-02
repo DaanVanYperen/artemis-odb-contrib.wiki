@@ -1,4 +1,4 @@
-- **[[Home/About]]**
+- **[[Home/About|Home]]**
 - **Components**
   - [[Basic|ComponentBasics]]
   - [[LibGDX|ComponentLibgdxBasics]]
