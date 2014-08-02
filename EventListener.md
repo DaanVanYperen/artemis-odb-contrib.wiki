@@ -1,5 +1,6 @@
 ## Listeners
 
+### Creating a listener
 Checklist:
 * Public
 * Annotated with `@Subscribe`
@@ -13,13 +14,19 @@ public void myCustomListener( MyEvent event )
 }
 ```
 
-## Listeners in Systems or Managers
+#### Listener and event superclasses
 
-Provided the `EventManager` is part of your `World`, all listeners on systems and managers are be automatically registered upon world initialization. 
+You can catch more than one event type by using an event superclass as parameter.
 
-Systems or managers added after the fact must be manually registered. see 'Listeners on other objects' below.
+If `PlayerDeathEvent` and `MonsterDeathEvent` extend `DeathEvent`, they will both trigger `public void myCustomListener( DeathEvent event )`
 
-## Listeners on other objects
+### Listeners in Systems or Managers
+
+Provided the `EventManager` is part of your `World`, all listeners on system and manager classes are be automatically registered upon world initialization. 
+
+Systems or managers added to a world after initialization must be manually registered. see 'Listeners on other objects' below.
+
+### Listeners on other objects
 
 Listeners on an object outside Artemis are supported. They are resolved with the active [[ListenerFinderStrategy]].
 
