@@ -4,6 +4,7 @@
   - [[LibGDX|ComponentLibgdxBasics]]
 - **Event Bus**
   - [[The Basics|EventBasics]]
+  - [[Event]]
   - [[Subscribing|EventListener]]
   - [[Dispatching|DispatchEvent]]
   - [[Custom Event Handling|EventStrategy]]
