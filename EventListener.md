@@ -1,4 +1,4 @@
-## Listeners
+## Subscribing to events
 
 ### Creating a listener
 Checklist:
