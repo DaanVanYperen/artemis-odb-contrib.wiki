@@ -1,6 +1,6 @@
 ## Contrib-eventbus
 
-This module allows inter system communication to artemis-odb via an event bus. Provides drop-in and go functionality to artemis-odb.
+This module allows inter system communication to artemis-odb via an event bus. Provides drop-in and go event functionality to artemis-odb.
 
 **Outline:**
 * drop in artemis event manager.
