@@ -3,7 +3,8 @@
   - [[Basic|ComponentBasics]]
   - [[LibGDX|ComponentLibgdxBasics]]
 - **Systems**
-  - [[Out of order processing|Deferred Systems]]
+  - [[Out of order processing/|Deferred Systems]]
+  - [[Subsystems|Deferred Systems]]
 - **Event Bus**
   - [[The Basics|EventBasics]]
   - [[Event]]
