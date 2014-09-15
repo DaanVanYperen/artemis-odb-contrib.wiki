@@ -14,6 +14,8 @@ public void myCustomListener( MyEvent event )
 }
 ```
 
+You can also [[cancel|CancelEvent]] events, and [[prioritize|PrioritizeEvent]] event handling.
+
 #### Listener and event superclasses
 
 You can catch more than one event type by using an event superclass as parameter.
