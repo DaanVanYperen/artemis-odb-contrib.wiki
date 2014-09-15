@@ -10,4 +10,6 @@
   - [[Event]]
   - [[Subscribing|EventListener]]
   - [[Dispatching|DispatchEvent]]
+  - [[Cancelling|CancelEvent]]
+  - [[Prioritizing|PrioritizeEvent]]
   - [[Custom Event Handling|EventStrategy]]
