@@ -3,11 +3,11 @@
 This module allows inter system communication to artemis-odb via an event bus. Provides drop-in and go event functionality to artemis-odb.
 
 **Outline:**
-* drop in artemis event manager.
 * annotation based event subscription [[@Subscribe|EventListener]]
-* automated listener registration on systems and managers
+* automatic listener registration on systems and managers
 * listeners outside artemis-odb supported.
-* Dispatching and listener resolution is customizable.
+* Provide your own dispatching and listener resolutions.
+* Built in event cancellation, listener priority.
 * Default dispatcher is synchronous
 
 ### Getting started
