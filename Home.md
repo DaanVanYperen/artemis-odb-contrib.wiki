@@ -12,4 +12,4 @@ Bootstrap your artemis-odb experience with these drop-in systems and managers.
 **Modules**
 `+desktop`
 
-* [[contrib-network|NetworkBasics]] - A simple eventbus for synchronous inter-system communication
+* [[contrib-network|NetworkBasics]] - drop in basic networking
