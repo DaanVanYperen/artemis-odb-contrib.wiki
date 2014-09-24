@@ -3,7 +3,7 @@
 Bootstrap your artemis-odb experience with these drop-in systems and managers. 
 
 **Modules**
-`+desktop` `+gwt` `android (untested)`
+`+desktop` `+gwt` `?android (untested)`
 * [[contrib-core|CoreBasics]] - subsystems/deferred systems, utilities
 * [[contrib-components|ComponentBasics]] - A set of prefab components and systems
   * [[contrib-components-libgdx|ComponentLibgdxBasics]] - components that depend on LibGDX
