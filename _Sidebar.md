@@ -1,10 +1,10 @@
 - **[[Home/About|Home]]**
 - [[Getting started|GettingStarted]]
-- **Components**
-  - [[Basic|ComponentBasics]]
-- **Systems**
+- **Core**
   - [[Out of order processing|Deferred Systems]]
   - [[Subsystems|Deferred Systems]]
+- **Jam**
+  - [[Components|ComponentBasics]]
 - **Event Bus**
   - [[The Basics|EventBasics]]
   - [[Event]]
