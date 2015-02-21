@@ -1,3 +1,3 @@
-## contrib-components
+## contrib-jam
 
-This module provides some examples for 2D systems and components to help get you started on your trek to Entity Component System competence! 
+This module provides some libGDX oriented 2D systems and components to help give you some ideas!
