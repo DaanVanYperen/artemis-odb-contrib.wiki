@@ -2,7 +2,6 @@
 - [[Getting started|GettingStarted]]
 - **Components**
   - [[Basic|ComponentBasics]]
-  - [[LibGDX|ComponentLibgdxBasics]]
 - **Systems**
   - [[Out of order processing|Deferred Systems]]
   - [[Subsystems|Deferred Systems]]
