@@ -2,7 +2,7 @@
 - [[Getting started|GettingStarted]]
 - **Core**
   - [[Subsystems|Deferred Systems]]
-  - [[Plugins]]
+  - [[Plugins|Plugin]]
   - [[Extended Component Mappers]]
   - [[WorldConfigurationBuilder]]
 - **Jam**
