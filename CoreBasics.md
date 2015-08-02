@@ -1,5 +1,8 @@
 # Contrib-core
 
 Provides 
-- [[Subsystems|Deferred-Systems]]
+- [[Out of order processing|Deferred Systems]]
+- [[Subsystems|Deferred Systems]]
+- [[Plugins]]
+- [[Extended Component Mappers]]
 - Generic utilities.
