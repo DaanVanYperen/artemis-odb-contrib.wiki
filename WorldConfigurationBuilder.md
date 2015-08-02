@@ -18,5 +18,5 @@ This is especially useful for writing [[plugins|Plugin]].
   .with( WorldConfigurationBuilder.Priority.HIGH + 1, new MyPluginA())
 ```
 
-Artemis-odb calls systems and managers from highest to lowest priority. 
+Artemis-odb calls systems and managers from highest to lowest priority.<br/> 
 Default priority is `NORMAL`.
