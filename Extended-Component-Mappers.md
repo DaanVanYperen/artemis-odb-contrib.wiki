@@ -3,7 +3,8 @@
 Easily create and remove components, helps you write shorter code.
 
 ```java   
-   if ( !mPhysics.has(e) ) { e.edit().add(Physics.class); } Physics p = mPhysics.get(e);
+   if ( !mPhysics.has(e) ) { e.edit().add(Physics.class); } 
+   Physics p = mPhysics.get(e);
 ```
 becomes
 ```java 
