@@ -4,6 +4,7 @@
   - [[Subsystems|Deferred Systems]]
   - [[Plugins]]
   - [[Extended Component Mappers]]
+  - [[WorldConfigurationBuilder]]
 - **Jam**
   - [[Components|ComponentBasics]]
 - **Event Bus**
