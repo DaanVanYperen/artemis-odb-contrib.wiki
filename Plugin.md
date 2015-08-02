@@ -6,9 +6,11 @@
 
 ### How?
 
-Extend `ArtemisPlugin`. see [[WorldConfigurationBuilder]] for all options.
+Implement `ArtemisPlugin#setup(WorldConfigurationBuilder)`. 
 
-### Full Example
+see [[WorldConfigurationBuilder]] for all options.
+
+### Example
 
 ```java
 public class MyPlugin implements ArtemisPlugin {
