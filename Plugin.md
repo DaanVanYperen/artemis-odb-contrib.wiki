@@ -17,7 +17,7 @@ public class MyPlugin implements ArtemisPlugin {
         b.dependsOn(TagManager.class, GroupManager.class);
         b.dependsOn(MySystemA.class, MySystemB.class);
         // Optionally Specify loading order.
-        b.with(WorldConfigurationBuilder.Priority.HIGH, new MyBeforeOtherSystemsA());
+        b.with(WorldConfigurationBuilder.Priority.HIGH, new LoadFirstSystem());
         // And your custom DI features!
         b.register(new MyFieldResolver());
     }
