@@ -11,8 +11,8 @@
 
 ### Order
 
-Order of addition is preserved, but can be overridden. 
-This is specifically useful for writing [[plugins|Plugin]].
+Order of addition is preserved, but can be overridden.<br/>
+This is especially useful for writing [[plugins|Plugin]].
 
 ```java
   .with( WorldConfigurationBuilder.Priority.HIGH + 1, new MyPluginA())
