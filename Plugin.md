@@ -8,7 +8,7 @@
 
 Implement `ArtemisPlugin`. 
 
-When adding plugin dependencies, use `WorldConfigurationBuilder#dependsOn` instead of `#wire`. `#DependsOn` ensures dependencies that already exist are not instanced twice.
+When adding plugin dependencies, use `WorldConfigurationBuilder#dependsOn` instead of `#wire`. `#DependsOn` ensures dependencies that already exist are not instanced twice. Plugin users are not required to use #DependsOn as their systems/managers will be instanced before the plugins.
 
 see [[WorldConfigurationBuilder]] for all options.
 
