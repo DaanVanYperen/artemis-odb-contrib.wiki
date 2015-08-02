@@ -1,0 +1,22 @@
+
+### Usage
+
+```
+  new WorldConfigurationBuilder();
+   .with( new MyManagerA(), new MyManagerB()  ) 
+   .with( new MySystemA(), new MySystemB(), new MySystemN()  )
+   .with( new MyPluginA(), new MyPluginB(), new MyPluginN()  )
+   .build();
+```
+
+### Order
+
+Order of addition is preserved, but can be overridden. 
+This is specifically useful for writing [[plugins|Plugin]].
+
+```java
+  .with( WorldConfigurationBuilder.Priority.HIGH + 1, new MyPluginA())
+```
+
+Artemis-odb calls systems and managers from highest to lowest priority. 
+Default priority is `NORMAL`.
