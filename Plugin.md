@@ -1,7 +1,7 @@
 ### Why
 
-- Wraps up your extension into an easy to use drop in plugin.
-- Avoid conflicting managers/systems with other extensions.
+- Make your extension more robust and easy to use. 
+- Avoid dependency clashes with other extensions.
 - Inject systems/managers before/after others.
 
 ### Example
