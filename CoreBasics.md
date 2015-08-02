@@ -1,8 +1,7 @@
 # Contrib-core
 
 Provides 
-- [[Out of order processing|Deferred Systems]]
-- [[Subsystems|Deferred Systems]]
-- [[Plugins]]
-- [[Extended Component Mappers]]
+- [[Subsystems|Deferred Systems]] - Batch entities matching Aspect through multiple subsystems.
+- [[Extended Component Mappers]] - Like `ComponentMapper` but better!
+- [[Plugin]] - Create drop-in extensions for artemis-odb!
 - Generic utilities.
