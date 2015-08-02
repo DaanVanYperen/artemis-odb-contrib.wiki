@@ -4,7 +4,6 @@
   - [[Subsystems|Deferred Systems]]
   - [[Plugins]]
   - [[Extended Component Mappers]]
-  - [[Out of order processing|Deferred Systems]]
 - **Jam**
   - [[Components|ComponentBasics]]
 - **Event Bus**
