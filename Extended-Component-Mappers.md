@@ -11,7 +11,7 @@ becomes
   Physics p = mPhysics.create(e);
 ```
 
-### Features.
+### Features
 
 Identical to ComponentMapper, but adds:
 
