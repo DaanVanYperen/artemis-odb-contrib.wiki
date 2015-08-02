@@ -9,6 +9,7 @@ Convenience var-arg addition of systems, managers. Supports [[plugins|Plugin]].
    .with( new MyManagerA(), new MyManagerB()  ) 
    .with( new MySystemA(), new MySystemB(), new MySystemN()  )
    .with( new MyPluginA(), new MyPluginB(), new MyPluginN()  )
+   .register( new MyDIResolver())
    .build();
 ```
 
