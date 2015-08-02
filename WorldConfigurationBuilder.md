@@ -4,7 +4,7 @@ Convenience var-arg addition of systems, managers. Supports [[plugins|Plugin]].
 
 ### Usage
 
-```
+```java
   new WorldConfigurationBuilder();
    .with( new MyManagerA(), new MyManagerB()  ) 
    .with( new MySystemA(), new MySystemB(), new MySystemN()  )
