@@ -19,7 +19,7 @@ Identical to ComponentMapper, but adds:
 - `#remove(entity)` Removes component, does nothing when already removed.
 - `#getSafe(entity,passthrough)` Returns component, or passthrough if missing.
 
-Uses [Transmuters](https://github.com/junkdog/artemis-odb/wiki/Entity) (bottom of page).
+Uses [Transmuters](https://github.com/junkdog/artemis-odb/wiki/Entity) behind the scenes.
 
 ### Setup
 
