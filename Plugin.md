@@ -11,13 +11,17 @@ public class MyPlugin implements ArtemisPlugin {
 
     @Override
     public void setup(WorldConfigurationBuilder b) {
+
         // hook plugins.
         b.dependsOn(ExtendedComponentMapperPlugin.class);
+
         // hook managers or systems.
         b.dependsOn(TagManager.class, GroupManager.class);
         b.dependsOn(MySystemA.class, MySystemB.class);
+
         // Optionally Specify loading order.
         b.with(WorldConfigurationBuilder.Priority.HIGH, new LoadFirstSystem());
+
         // And your custom DI features!
         b.register(new MyFieldResolver());
     }
