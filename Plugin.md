@@ -1,7 +1,7 @@
 ### Why
 
-- Make your extension more robust and easy to use. 
-- Avoid dependency clashes with other extensions.
+- Makes your odb extension easy to use. 
+- Avoids dependency clashes with other extensions.
 - Inject systems/managers before/after others.
 
 ### Example
