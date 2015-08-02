@@ -1,10 +1,10 @@
 - **[[Home/About|Home]]**
 - [[Getting started|GettingStarted]]
 - **Core**
-  - [[Out of order processing|Deferred Systems]]
   - [[Subsystems|Deferred Systems]]
   - [[Plugins]]
   - [[Extended Component Mappers]]
+  - [[Out of order processing|Deferred Systems]]
 - **Jam**
   - [[Components|ComponentBasics]]
 - **Event Bus**
