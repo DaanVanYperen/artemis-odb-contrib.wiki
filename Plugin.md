@@ -4,7 +4,11 @@
 - Avoids dependency clashes with other extensions.
 - Inject systems/managers before/after others.
 
-### Example
+### How?
+
+Extend `ArtemisPlugin`. see [[WorldConfigurationBuilder]] for all options.
+
+### Full Example
 
 ```java
 public class MyPlugin implements ArtemisPlugin {
