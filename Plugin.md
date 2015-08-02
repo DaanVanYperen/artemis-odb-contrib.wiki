@@ -6,7 +6,11 @@
 
 ### How?
 
-Implement `ArtemisPlugin`. see [[WorldConfigurationBuilder]] for all options.
+Implement `ArtemisPlugin`. 
+
+When adding plugin dependencies, use `WorldConfigurationBuilder#dependsOn` instead of `#wire`. `#DependsOn` ensures dependencies that already exist are not instanced twice.
+
+see [[WorldConfigurationBuilder]] for all options.
 
 ### Example
 
