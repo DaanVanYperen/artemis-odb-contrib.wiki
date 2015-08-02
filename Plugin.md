@@ -6,9 +6,7 @@
 
 ### How?
 
-Implement `ArtemisPlugin#setup(WorldConfigurationBuilder)`. 
-
-see [[WorldConfigurationBuilder]] for all options.
+Implement `ArtemisPlugin`. see [[WorldConfigurationBuilder]] for all options.
 
 ### Example
 
