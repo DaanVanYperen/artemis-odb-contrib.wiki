@@ -1,7 +1,10 @@
 - **[[Home/About|Home]]**
 - [[Getting started|GettingStarted]]
 - **Core**
-  - [[Subsystems|Deferred Systems]]
+  - Abstract Systems
+    - [[Timeboxed|Timeboxed System]]
+    - [[Router|Deferred Systems]]
+  - [[Router|Deferred Systems]]
   - [[Plugins|Plugin]]
   - [[Extended Component Mappers]]
   - [[WorldConfigurationBuilder]]
