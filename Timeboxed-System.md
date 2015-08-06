@@ -1,4 +1,4 @@
-### Timeboxed
+### TimeboxedProcessingSystem
 
 Processes entities until time runs out. Continues where it left off next invocation. 
 
