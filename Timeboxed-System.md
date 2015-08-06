@@ -8,7 +8,7 @@ Drop in replacement for `EntityProcessingSystem`.
 
 Best used to time constrain and spread out high numbers of small or predictable entity operations. 
 
-Expect system runtime to overrun by (at most) one full operation.
+System runtime can overrun by (at most) one full entity operation.
 
 ### Example
 
