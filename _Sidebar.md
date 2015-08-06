@@ -4,7 +4,6 @@
   - Abstract Systems
     - [[Timeboxed|Timeboxed System]]
     - [[Router|Deferred Systems]]
-  - [[Router|Deferred Systems]]
   - [[Plugins|Plugin]]
   - [[Extended Component Mappers]]
   - [[WorldConfigurationBuilder]]
