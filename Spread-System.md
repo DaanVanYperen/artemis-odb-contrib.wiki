@@ -1,10 +1,12 @@
-### PacedProcessingSystem
+### SpreadProcessingSystem
 
 Optimally spread out entity operations but still ensure a fixed interval between calls.
 
 ### Details
 
 Drop in replacement for `EntityProcessingSystem`.
+
+Best used to spread out work over multiple frames to obtain a more steady frame rate.
 
 Iteration speed increases/decreases based on the number of entities.
 
