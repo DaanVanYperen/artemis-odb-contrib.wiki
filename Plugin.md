@@ -9,7 +9,7 @@ Packages your artemis-odb extensions as a drop in plugin!
 
 ### How?
 
-Implement `ArtemisPlugin`. Register dependencies to `WorldConfigurationBuilder` argument.
+Implement `ArtemisPlugin`. Register dependencies via `WorldConfigurationBuilder`.
 
 ### Special note about Dependencies
 
