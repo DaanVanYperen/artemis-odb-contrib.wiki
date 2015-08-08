@@ -2,8 +2,8 @@
 - [[Getting started|GettingStarted]]
 - **Core**
   - Abstract Systems
-    - [[Paced|Paced System]]
     - [[Router|Deferred Systems]]
+    - [[Spread|Spread System]]
     - [[Timeboxed|Timeboxed System]]
   - [[Plugins|Plugin]]
   - [[Extended Component Mappers]]
