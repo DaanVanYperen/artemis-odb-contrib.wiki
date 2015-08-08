@@ -9,7 +9,9 @@ Packages your artemis-odb extensions as a drop in plugin!
 
 ### How?
 
-Implement `ArtemisPlugin`. 
+Implement `ArtemisPlugin`. Register dependencies to `WorldConfigurationBuilder` argument.
+
+### Special note about Dependencies
 
 When adding plugin dependencies, use `WorldConfigurationBuilder#dependsOn` instead of `#wire`. `#DependsOn` ensures dependencies that already exist are not instanced twice. Plugin users are not required to use `#DependsOn` as their systems/managers will be instanced before the plugins.
 
