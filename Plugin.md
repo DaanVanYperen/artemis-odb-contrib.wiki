@@ -13,7 +13,7 @@ Implement `ArtemisPlugin`. Register dependencies via `WorldConfigurationBuilder`
 
 ### Special note about Dependencies
 
-When adding plugin dependencies, use `WorldConfigurationBuilder#dependsOn` instead of `#wire`. `#DependsOn` ensures dependencies that already exist are not instanced twice. Plugin users are not required to use `#DependsOn` as their systems/managers will be instanced before the plugins.
+When adding plugin dependencies, use `WorldConfigurationBuilder#dependsOn` instead of `#wire`. `#DependsOn` ensures dependencies that already exist are not instanced twice. The game itself is not required to use `#DependsOn` as non plugin systems/managers will be instanced before any plugins.
 
 see [[WorldConfigurationBuilder]] for all options.
 
