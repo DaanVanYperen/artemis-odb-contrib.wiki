@@ -15,12 +15,11 @@ Iteration speed increases/decreases based on the number of entities.
 ```java
 public class MyPacedSystem extends PacedProcessingSystem {
 	public MyPacedSystem(Aspect.Builder aspect) {
-		super(aspect, 1/60f); 
-                // Trigger entities once every 60 frames.
+		super(aspect, 0.25f); // 250ms 
 	}
 	@Override
 	protected void process(Entity e) {
-		doAction(e); 
+		doAction(e); // called every 250ms
 	}
 }
 ```
