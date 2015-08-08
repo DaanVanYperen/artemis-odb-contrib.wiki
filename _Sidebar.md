@@ -2,8 +2,9 @@
 - [[Getting started|GettingStarted]]
 - **Core**
   - Abstract Systems
-    - [[Timeboxed|Timeboxed System]]
+    - [[Paced|Paced System]]
     - [[Router|Deferred Systems]]
+    - [[Timeboxed|Timeboxed System]]
   - [[Plugins|Plugin]]
   - [[Extended Component Mappers]]
   - [[WorldConfigurationBuilder]]
