@@ -2,7 +2,8 @@ Packages your artemis-odb extensions as a drop in plugin!
 
 ### Why
 
-- Makes your odb extension easy to use. 
+- Users can add your odb extension with a single line of code. 
+- Allows other plugin developers to build upon your extension.
 - Avoids dependency clashes with other extensions.
 - Inject systems/managers before/after others.
 
