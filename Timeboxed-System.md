@@ -6,7 +6,7 @@ Processes entities until time runs out. Continues where it left off next invocat
 
 Drop in replacement for `EntityProcessingSystem`.
 
-Best used to time constrain and spread out high numbers of small or predictable entity operations. 
+Best used to time constrain and spread out high numbers of small or predictable entity operations, while maximizing throughput. 
 
 System runtime can overrun by (at most) one full entity operation.
 
