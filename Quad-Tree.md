@@ -1,0 +1,3 @@
+# Quad Tree
+
+Quad trees are cool! Lets write some docs about one thats implemented...
