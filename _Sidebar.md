@@ -18,3 +18,5 @@
   - [[Cancelling|CancelEvent]]
   - [[Prioritizing|PrioritizeEvent]]
   - [[Custom Event Handling|EventStrategy]]
+- **Plugin**
+  - [[Profiler Plugin]]
