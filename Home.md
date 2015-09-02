@@ -7,3 +7,6 @@ Bootstrap your artemis-odb experience with these drop-in systems and managers.
 * [[contrib-core|CoreBasics]] - subsystems/deferred systems, utilities
 * [[contrib-jam|ComponentBasics]] - A set of prefab components and systems
 * [[contrib-eventbus|EventBasics]] - A simple eventbus for synchronous inter-system communication
+
+**Plugins**
+* [[contrib-plugin-profiler|Profiler Plugin]] - Profile system runtimes.
