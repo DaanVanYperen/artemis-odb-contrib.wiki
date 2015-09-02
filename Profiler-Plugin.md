@@ -5,7 +5,6 @@ Drop in plugin that wraps all artemis systems in a runtime profiler. LibGDX only
 ### Setup
 
 1. Add the `contrib-plugin-profiler` package to the project.
-1a. gwt: ```<inherits name='net.mostlyoriginal.ContribPluginProfiler' />```
 2. Add plugin to your world configuration.
 
 ```java
