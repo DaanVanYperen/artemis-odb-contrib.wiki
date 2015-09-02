@@ -9,4 +9,4 @@ Bootstrap your artemis-odb experience with these drop-in systems and managers.
 * [[contrib-eventbus|EventBasics]] - A simple eventbus for synchronous inter-system communication
 
 **Plugins**
-* [[contrib-plugin-profiler|Profiler Plugin]] - Profile system runtimes.
+* [[contrib-plugin-profiler|Profiler Plugin]] - Profile system runtime with a button press!
