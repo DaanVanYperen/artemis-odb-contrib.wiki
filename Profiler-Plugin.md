@@ -4,7 +4,7 @@ Drop in plugin that wraps all artemis systems in a runtime profiler. LibGDX only
 
 ### Setup
 
- 1. Add the `contrib-plugin-profiler` package to the project.
+ 1. Add the `contrib-plugin-profiler` dependency to the core target.
  2. Add plugin to your world configuration.
  
    ```java
@@ -17,7 +17,7 @@ No additional configuration required!
 
 ### GWT/HTML5
 
- 1. Include the sources for `contrib-plugin-profiler` in your web target.
+ 1. Include the sources for `contrib-plugin-profiler` to your web target.
  2. add the following to your game `.gwt.xml`
 ```xml
      <inherits name='net.mostlyoriginal.ContribPluginProfiler' />
