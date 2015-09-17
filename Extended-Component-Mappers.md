@@ -18,6 +18,7 @@ Identical to ComponentMapper, but adds:
 - `#create(entity)` Creates component, or returns existing.
 - `#remove(entity)` Removes component, does nothing when already removed.
 - `#getSafe(entity,passthrough)` Returns component, or passthrough if missing.
+- `#set(entity, boolean)` Toggle components, useful for tag components.
 
 Uses [Transmuters](https://github.com/junkdog/artemis-odb/wiki/Entity) behind the scenes.
 
