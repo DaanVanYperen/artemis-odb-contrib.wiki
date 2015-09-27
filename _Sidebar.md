@@ -5,9 +5,7 @@
     - [[Router|Deferred Systems]]
     - [[Spread|Spread System]]
     - [[Timeboxed|Timeboxed System]]
-  - [[Plugins|Plugin]]
   - [[Extended Component Mappers]]
-  - [[WorldConfigurationBuilder]]
 - **Jam**
   - [[Components|ComponentBasics]]
 - **Event Bus**
