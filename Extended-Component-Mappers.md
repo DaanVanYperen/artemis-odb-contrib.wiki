@@ -1,3 +1,5 @@
+**Out of date, some of this functionality has been merged with odb-core**
+
 ### Why?
 
 Easily create and remove components, helps you write shorter code.
