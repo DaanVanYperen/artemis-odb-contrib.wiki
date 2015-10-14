@@ -10,7 +10,7 @@ eventManager.dispatch() will block until all of the events have been called. The
 
 ## Dispatching from Systems or Managers
 
-You can use artemis-odb's lightweight DI functionality [@Wire](https://github.com/junkdog/artemis-odb/wiki/@Wire) to easily dispatch events from systems and managers.
+You can easily dispatch events from systems and managers.
 
 ```java
 public static class DispatchSystem extends VoidEntitySystem {
