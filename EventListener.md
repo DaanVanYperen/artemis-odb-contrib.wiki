@@ -24,7 +24,7 @@ If `PlayerDeathEvent` and `MonsterDeathEvent` extend `DeathEvent`, they will bot
 
 ### Listeners in Systems or Managers
 
-Provided the `EventManager` is part of your `World`, all listeners on system and manager classes are be automatically registered upon world initialization. 
+Provided the `EventSystem` is part of your `World`, all listeners on system and manager classes are automatically registered upon world initialization. 
 
 Systems or managers added to a world after initialization must be manually registered. see 'Listeners on other objects' below.
 
@@ -33,5 +33,5 @@ Systems or managers added to a world after initialization must be manually regis
 Listeners on an object outside Artemis are supported. They are resolved with the active [[ListenerFinderStrategy]].
 
 ```java
-eventManager.registerEvents(myObject);
+eventSystem.registerEvents(myObject);
 ```
