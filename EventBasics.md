@@ -12,6 +12,6 @@ This module allows inter system communication to artemis-odb via an event bus. P
 
 ### Getting started
 
-* Register `EventManager` with artemis-odb `world.setManager(new EventManager())`
+* Register `EventSystem` with artemis-odb `config.setSystem(EventSystem.class)`
 * Declare [[Listeners|EventListener]] in your classes.
 * Start [[dispatching|DispatchEvent]]!
