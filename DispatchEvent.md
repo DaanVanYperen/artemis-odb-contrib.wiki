@@ -13,7 +13,7 @@ eventSystem.dispatch() will block until all of the events have been called. Ther
 You can easily dispatch events from systems and managers.
 
 ```java
-public static class DispatchSystem extends VoidEntitySystem {
+public static class DispatchSystem extends BaseSystem {
 
     EventSystem es;
 
