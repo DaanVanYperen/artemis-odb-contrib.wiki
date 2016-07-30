@@ -26,4 +26,4 @@ public static class DispatchSystem extends BaseSystem {
 
 **Customized Dispatching**
 
-You can override the dispatching functionality by providing your own [[EventDispatchStrategy]].
+You can override the dispatching functionality by providing your own [[EventDispatchStrategy|EventStrategy]].
