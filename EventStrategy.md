@@ -11,4 +11,4 @@ Be mindful that artemis-odb supports multiple world instances at the same time, 
 
 ### Overriding listener finding
 
-The default strategy looks for `@Subscribe` annotations on your listener methods. If you want to resolve your listeners differently, for example by matching method prefixes, implement your own `ListenerFinderStrategy` and register it via the EventManager constructor.
+The default strategy looks for `@Subscribe` annotations on your listener methods. If you want to resolve your listeners differently, for example by matching method prefixes, implement your own `ListenerFinderStrategy` and register it via the EventSystem constructor.
