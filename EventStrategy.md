@@ -5,7 +5,7 @@ If you want to change the eventbus behavior there are some options.
 ### Overriding event dispatching
 
 If you need better performance, asynchronous events or otherwise, you can implement your own version of 
-`EventDispatchStrategy`. Add it to your EventManager's constructor to override listener registration and event dispatching. 
+`EventDispatchStrategy`. Add it to your EventSystem's constructor to override listener registration and event dispatching. 
 
 Be mindful that artemis-odb supports multiple world instances at the same time, so the strategy should generally support this.
 
