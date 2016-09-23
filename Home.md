@@ -10,3 +10,6 @@ Bootstrap your artemis-odb experience with these drop-in systems and managers.
 
 **Plugins**
 * [[contrib-plugin-profiler|Profiler Plugin]] - Profile system runtime with a button press!
+
+**Migration guides**
+* [[Migrate to 2.0.0]]
