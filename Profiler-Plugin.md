@@ -25,7 +25,7 @@ No additional configuration required!
           
 ### Usage
 
-Press F3 to open and close the profiler. 
+Press 'P' to open and close the profiler. 
 
 ### Will this hurt performance?
 
