@@ -75,7 +75,7 @@ Does not support worlds with customized `ComponentMapper`, `EntityManager`, `Sub
 
 ```java
   // register the plugin on your world configuration builder.  
-  worldConfigurationBuilder.dependsOn(LifecycleListenerPlugin.class)
+  worldConfigurationBuilder.dependsOn(LifecycleListenerPlugin.class);
 ```
 
 ```java
