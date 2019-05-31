@@ -14,6 +14,7 @@ Bootstrap your artemis-odb experience with these drop-in systems and managers.
 * [[contrib-plugin-singleton|Singleton Plugin]] - Singleton component support.
 * [[contrib-plugin-lifecycle-listener|Lifecycle Listener Plugin]] - Hook into odb lifecycle.
 * [[contrib-plugin-logging-api|Logging API Plugin]] - Integrate logging into your plugins.
+* [[contrib-plugin-operations|Operations Plugin]] - Like libGDX's actions, but for components.
 
 **Migration guides**
 * [[Migrate to 2.0.0]]
