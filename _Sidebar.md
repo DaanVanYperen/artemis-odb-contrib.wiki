@@ -23,4 +23,4 @@
   - [[Singleton Plugin]]
   - [[Lifecycle Listener Plugin]]
   - [[Logging API Plugin]]
-  - [[operations Plugin]]
+  - [[Operations Plugin]]
