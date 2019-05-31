@@ -1,4 +1,4 @@
-`In artemis-odb-contrib 2.5.0-SNAPSHOT, release planned for artemis-odb 2.3.0. Desktop only`
+`In artemis-odb-contrib 2.5.0-SNAPSHOT, release planned for artemis-odb 2.3.0. All platforms.`
 
 ## Singleton plugin
 
