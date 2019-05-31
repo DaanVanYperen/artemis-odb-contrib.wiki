@@ -33,6 +33,8 @@ class PlayerControlSystem extends BaseSystem {
 }
 ```
 
+Components are instanced at the moment of the first injection.
+
 ### see also
 
 https://youtu.be/W3aieHjyNvw?t=735
