@@ -19,3 +19,8 @@
   - [[Custom Event Handling|EventStrategy]]
 - **Plugin**
   - [[Profiler Plugin]]
+  - [[Debugger Plugin]]
+  - [[Singleton Plugin]]
+  - [[Lifecycle Listener Plugin]]
+  - [[Logging API Plugin]]
+  - [[operations Plugin]]
