@@ -7,20 +7,13 @@
     - [[Timeboxed|Timeboxed System]]
   - [[Extended Component Mappers]]
   - [[QuadTrees|QuadTree]]
-- **Jam**
-  - [[Components|ComponentBasics]]
-- **Event Bus**
-  - [[The Basics|EventBasics]]
-  - [[Event]]
-  - [[Subscribing|EventListener]]
-  - [[Dispatching|DispatchEvent]]
-  - [[Cancelling|CancelEvent]]
-  - [[Prioritizing|PrioritizeEvent]]
-  - [[Custom Event Handling|EventStrategy]]
-- **Plugin**
+- **Plugins**
+  - [[Event Bus Plugin|EventBasics]]
   - [[Profiler Plugin]]
   - [[Debugger Plugin]]
   - [[Singleton Plugin]]
   - [[Lifecycle Listener Plugin]]
   - [[Logging API Plugin]]
   - [[Operations Plugin]]
+- **Jam**
+  - [[Components|ComponentBasics]]
