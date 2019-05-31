@@ -1,3 +1,5 @@
+`In artemis-odb-contrib 2.5.0-SNAPSHOT, release planned for artemis-odb 2.3.0. Desktop only`
+
 ## Singleton plugin
 
 Handles singleton component lifecycle and injection. Makes it easy to locate and access singleton components. 
