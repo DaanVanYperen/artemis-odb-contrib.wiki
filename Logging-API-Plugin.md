@@ -1,3 +1,7 @@
+`All platforms`
+
+## Logging API Plugin
+
 Provides a lightweight logging facade that brings logging to your systems and plugins. Comes with an extendable API and a premade libGDX implementation which works on all platforms.
 
 Before you use this plugin consider using [SLF4J](https://www.slf4j.org/). You want to use this plugin when SLF4J is not an option due to platform or dependency limitations.
